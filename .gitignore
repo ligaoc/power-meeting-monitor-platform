@@ -1,0 +1,47 @@
+# 大文件和模型
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# mock 文件夹
+mock/
+
+# 依赖目录
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 环境文件
+.env.local
+*.local
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# 日志
+logs/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 压缩包
+*.zip
+
+# Python 虚拟环境
+venv/
+.venv/
+env/
+
+# Supabase 本地数据
+supabase/.branches/
+supabase/.temp/
